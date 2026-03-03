@@ -1,0 +1,23 @@
+CREATE TABLE superstore (
+    `Row ID` INT,
+    `Order ID` VARCHAR(20),
+    `Order Date` VARCHAR(20),
+    `Ship Date` VARCHAR(20),
+    `Ship Mode` VARCHAR(30),
+    `Customer ID` VARCHAR(20),
+    `Customer Name` VARCHAR(50),
+    `Segment` VARCHAR(30),
+    `Country` VARCHAR(50),
+    `City` VARCHAR(50),
+    `State` VARCHAR(50),
+    `Postal Code` VARCHAR(10),
+    `Region` VARCHAR(20),
+    `Product superstoresuperstoresuperstoreID` VARCHAR(30),
+    `Category` VARCHAR(50),
+    `Sub-Category` VARCHAR(50),
+    `Product Name` VARCHAR(200),
+    `Sales` DECIMAL(10,4),
+    `Quantity` INT,
+    `Discount` DECIMAL(5,2),
+    `Profit` DECIMAL(10,4)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
